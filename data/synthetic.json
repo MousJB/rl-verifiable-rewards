@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "p000",
+  "family": "add",
+  "level": "easy",
+  "statement": "(51 : ℕ) + 55 = 106",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p001",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 3 = 3 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p002",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 18 ∣ 18 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p003",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 66)",
+  "reference": "intro n\n  exact ⟨n + 33, by ring⟩"
+ },
+ {
+  "id": "p004",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 13 * a * b ≤ 8 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p005",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 39",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p006",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(264 : ℕ) % 7 = 5",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p007",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(20 : ℕ) * 30 = 600",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p008",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 30) ^ 2 + 6",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p009",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 33",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p010",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 9 = 28 → x = 19",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p011",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 5) ^ 2 = x ^ 2 + 10 * x + 25",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p012",
+  "family": "add",
+  "level": "easy",
+  "statement": "(14 : ℕ) + 81 = 95",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p013",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 17 = 17 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p014",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 36 ∣ 36 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p015",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 92)",
+  "reference": "intro n\n  exact ⟨n + 46, by ring⟩"
+ },
+ {
+  "id": "p016",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 3 * a * b ≤ 3 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p017",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 13",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p018",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(393 : ℕ) % 3 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p019",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(30 : ℕ) * 29 = 870",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p020",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 22) ^ 2 + 10",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p021",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 31",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p022",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 36 = 43 → x = 7",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p023",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 12) ^ 2 = x ^ 2 + 24 * x + 144",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p024",
+  "family": "add",
+  "level": "easy",
+  "statement": "(57 : ℕ) + 42 = 99",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p025",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 40 = 40 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p026",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 15 ∣ 15 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p027",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 72)",
+  "reference": "intro n\n  exact ⟨n + 36, by ring⟩"
+ },
+ {
+  "id": "p028",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 15 * a * b ≤ 8 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p029",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 67",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p030",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(153 : ℕ) % 2 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p031",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(27 : ℕ) * 19 = 513",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p032",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 30) ^ 2 + 0",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p033",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 6",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p034",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 26 = 27 → x = 1",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p035",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 20) ^ 2 = x ^ 2 + 40 * x + 400",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p036",
+  "family": "add",
+  "level": "easy",
+  "statement": "(65 : ℕ) + 44 = 109",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p037",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 16 = 16 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p038",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 22 ∣ 22 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p039",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 2 * a * b ≤ 2 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p040",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 73",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p041",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(133 : ℕ) % 5 = 3",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p042",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(27 : ℕ) * 6 = 162",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p043",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 26) ^ 2 + 17",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p044",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 29",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p045",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 6 = 12 → x = 6",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p046",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 11) ^ 2 = x ^ 2 + 22 * x + 121",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p047",
+  "family": "add",
+  "level": "easy",
+  "statement": "(67 : ℕ) + 64 = 131",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p048",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 7 = 7 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p049",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 21 ∣ 21 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p050",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 2 * a * b ≤ 5 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p051",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 71",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p052",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(190 : ℕ) % 10 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p053",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(8 : ℕ) * 27 = 216",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p054",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 20) ^ 2 + 17",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p055",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 38",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p056",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 19 = 48 → x = 29",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p057",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 3) ^ 2 = x ^ 2 + 6 * x + 9",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p058",
+  "family": "add",
+  "level": "easy",
+  "statement": "(78 : ℕ) + 51 = 129",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p059",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 21 = 21 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p060",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 38 ∣ 38 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p061",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 32)",
+  "reference": "intro n\n  exact ⟨n + 16, by ring⟩"
+ },
+ {
+  "id": "p062",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 3 * a * b ≤ 5 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p063",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 25",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p064",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(115 : ℕ) % 2 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p065",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(21 : ℕ) * 23 = 483",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p066",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 9) ^ 2 + 15",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p067",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 5",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p068",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 6 = 15 → x = 9",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p069",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 29) ^ 2 = x ^ 2 + 58 * x + 841",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p070",
+  "family": "add",
+  "level": "easy",
+  "statement": "(21 : ℕ) + 6 = 27",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p071",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 6 = 6 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p072",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 88)",
+  "reference": "intro n\n  exact ⟨n + 44, by ring⟩"
+ },
+ {
+  "id": "p073",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 14 * a * b ≤ 7 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p074",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 68",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p075",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(161 : ℕ) % 10 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p076",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(27 : ℕ) * 9 = 243",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p077",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 28) ^ 2 + 6",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p078",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 58",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p079",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 38 = 65 → x = 27",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p080",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 19) ^ 2 = x ^ 2 + 38 * x + 361",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p081",
+  "family": "add",
+  "level": "easy",
+  "statement": "(37 : ℕ) + 59 = 96",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p082",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 32 = 32 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p083",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 24 ∣ 24 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p084",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 12)",
+  "reference": "intro n\n  exact ⟨n + 6, by ring⟩"
+ },
+ {
+  "id": "p085",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 10 * a * b ≤ 6 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p086",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 15",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p087",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(269 : ℕ) % 11 = 5",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p088",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(22 : ℕ) * 12 = 264",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p089",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 16",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p090",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 2 = 20 → x = 18",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p091",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 4) ^ 2 = x ^ 2 + 8 * x + 16",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p092",
+  "family": "add",
+  "level": "easy",
+  "statement": "(30 : ℕ) + 49 = 79",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p093",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 11 = 11 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p094",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 23 ∣ 23 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p095",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 56)",
+  "reference": "intro n\n  exact ⟨n + 28, by ring⟩"
+ },
+ {
+  "id": "p096",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 1 * a * b ≤ 1 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p097",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 19",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p098",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(377 : ℕ) % 5 = 2",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p099",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(3 : ℕ) * 28 = 84",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p100",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 19) ^ 2 + 20",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p101",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 59",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p102",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 35 = 74 → x = 39",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p103",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 22) ^ 2 = x ^ 2 + 44 * x + 484",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p104",
+  "family": "add",
+  "level": "easy",
+  "statement": "(11 : ℕ) + 5 = 16",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p105",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 8 = 8 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p106",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 14 ∣ 14 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p107",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 78)",
+  "reference": "intro n\n  exact ⟨n + 39, by ring⟩"
+ },
+ {
+  "id": "p108",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 4 * a * b ≤ 2 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p109",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 12",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p110",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(209 : ℕ) % 3 = 2",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p111",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(3 : ℕ) * 21 = 63",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p112",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 1) ^ 2 + 6",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p113",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 12",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p114",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 8 = 39 → x = 31",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p115",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 7) ^ 2 = x ^ 2 + 14 * x + 49",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p116",
+  "family": "add",
+  "level": "easy",
+  "statement": "(9 : ℕ) + 88 = 97",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p117",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 2 = 2 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p118",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 3 * a * b ≤ 2 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p119",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 9",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p120",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(133 : ℕ) % 3 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p121",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(22 : ℕ) * 11 = 242",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p122",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 12) ^ 2 + 13",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p123",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 4 = 37 → x = 33",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p124",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 15) ^ 2 = x ^ 2 + 30 * x + 225",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p125",
+  "family": "add",
+  "level": "easy",
+  "statement": "(7 : ℕ) + 78 = 85",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p126",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 27 ∣ 27 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p127",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 26)",
+  "reference": "intro n\n  exact ⟨n + 13, by ring⟩"
+ },
+ {
+  "id": "p128",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 6 * a * b ≤ 5 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p129",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 61",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p130",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(311 : ℕ) % 4 = 3",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p131",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(24 : ℕ) * 23 = 552",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p132",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 7) ^ 2 + 30",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p133",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 50",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p134",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 4 = 15 → x = 11",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p135",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 28) ^ 2 = x ^ 2 + 56 * x + 784",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p136",
+  "family": "add",
+  "level": "easy",
+  "statement": "(22 : ℕ) + 45 = 67",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p137",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 34 = 34 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p138",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 16)",
+  "reference": "intro n\n  exact ⟨n + 8, by ring⟩"
+ },
+ {
+  "id": "p139",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 6 * a * b ≤ 8 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p140",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 2",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p141",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(261 : ℕ) % 12 = 9",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p142",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(15 : ℕ) * 30 = 450",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p143",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 19) ^ 2 + 27",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p144",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 20 = 43 → x = 23",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p145",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 13) ^ 2 = x ^ 2 + 26 * x + 169",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p146",
+  "family": "add",
+  "level": "easy",
+  "statement": "(86 : ℕ) + 34 = 120",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p147",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 10 = 10 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p148",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 37 ∣ 37 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p149",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 90)",
+  "reference": "intro n\n  exact ⟨n + 45, by ring⟩"
+ },
+ {
+  "id": "p150",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 2 * a * b ≤ 1 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p151",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 11",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p152",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(191 : ℕ) % 13 = 9",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p153",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(3 : ℕ) * 19 = 57",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p154",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 9) ^ 2 + 4",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p155",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 31 = 54 → x = 23",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p156",
+  "family": "add",
+  "level": "easy",
+  "statement": "(38 : ℕ) + 88 = 126",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p157",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 23 = 23 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p158",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 39 ∣ 39 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p159",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 116)",
+  "reference": "intro n\n  exact ⟨n + 58, by ring⟩"
+ },
+ {
+  "id": "p160",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 6 * a * b ≤ 3 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p161",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 40",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p162",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(218 : ℕ) % 13 = 10",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p163",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(15 : ℕ) * 28 = 420",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p164",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 21) ^ 2 + 2",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p165",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 1",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p166",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 39 = 52 → x = 13",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p167",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 23) ^ 2 = x ^ 2 + 46 * x + 529",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p168",
+  "family": "add",
+  "level": "easy",
+  "statement": "(44 : ℕ) + 22 = 66",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p169",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 16 ∣ 16 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p170",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 82)",
+  "reference": "intro n\n  exact ⟨n + 41, by ring⟩"
+ },
+ {
+  "id": "p171",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(232 : ℕ) % 2 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p172",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(14 : ℕ) * 29 = 406",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p173",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 23) ^ 2 + 18",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p174",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 27",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p175",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 3 = 14 → x = 11",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p176",
+  "family": "add",
+  "level": "easy",
+  "statement": "(10 : ℕ) + 35 = 45",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p177",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 45 = 45 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p178",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 12 ∣ 12 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p179",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 58)",
+  "reference": "intro n\n  exact ⟨n + 29, by ring⟩"
+ },
+ {
+  "id": "p180",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 16 * a * b ≤ 9 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p181",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 72",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p182",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(329 : ℕ) % 2 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p183",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(30 : ℕ) * 3 = 90",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p184",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 16) ^ 2 + 10",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p185",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 20",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p186",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 30 = 34 → x = 4",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p187",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 26) ^ 2 = x ^ 2 + 52 * x + 676",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p188",
+  "family": "add",
+  "level": "easy",
+  "statement": "(55 : ℕ) + 26 = 81",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p189",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 36 = 36 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p190",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 7 ∣ 7 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p191",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 108)",
+  "reference": "intro n\n  exact ⟨n + 54, by ring⟩"
+ },
+ {
+  "id": "p192",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 1 * a * b ≤ 3 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p193",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 52",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p194",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(367 : ℕ) % 8 = 7",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p195",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(12 : ℕ) * 2 = 24",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p196",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 7) ^ 2 + 0",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p197",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 46",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p198",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 1 = 35 → x = 34",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p199",
+  "family": "add",
+  "level": "easy",
+  "statement": "(14 : ℕ) + 26 = 40",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p200",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 40 ∣ 40 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p201",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 84)",
+  "reference": "intro n\n  exact ⟨n + 42, by ring⟩"
+ },
+ {
+  "id": "p202",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 5 * a * b ≤ 4 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p203",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 36",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p204",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(372 : ℕ) % 4 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p205",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(5 : ℕ) * 17 = 85",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p206",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 28) ^ 2 + 29",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p207",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 26",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p208",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 6 = 8 → x = 2",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p209",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 9) ^ 2 = x ^ 2 + 18 * x + 81",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p210",
+  "family": "add",
+  "level": "easy",
+  "statement": "(59 : ℕ) + 16 = 75",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p211",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 10 ∣ 10 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p212",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 12 * a * b ≤ 9 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p213",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(99 : ℕ) % 6 = 3",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p214",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(29 : ℕ) * 2 = 58",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p215",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 2) ^ 2 + 1",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p216",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 14",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p217",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 17 = 53 → x = 36",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p218",
+  "family": "add",
+  "level": "easy",
+  "statement": "(48 : ℕ) + 74 = 122",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p219",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 56",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p220",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(210 : ℕ) % 10 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p221",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(7 : ℕ) * 8 = 56",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p222",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 13) ^ 2 + 18",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p223",
+  "family": "prod",
+  "level": "medium",
+  "statement": "∀ x y : ℝ, 0 ≤ x → 0 ≤ y → 0 ≤ x * y + 19",
+  "reference": "intro x y hx hy\n  positivity"
+ },
+ {
+  "id": "p224",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 1 = 10 → x = 9",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p225",
+  "family": "add",
+  "level": "easy",
+  "statement": "(36 : ℕ) + 44 = 80",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p226",
+  "family": "comm",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 22 = 22 + x",
+  "reference": "intro x\n  omega"
+ },
+ {
+  "id": "p227",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 25 ∣ 25 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p228",
+  "family": "lt",
+  "level": "easy",
+  "statement": "∀ n : ℕ, n < n + 80",
+  "reference": "intro n\n  omega"
+ },
+ {
+  "id": "p229",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(38 : ℕ) % 2 = 0",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p230",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(10 : ℕ) * 7 = 70",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p231",
+  "family": "nonneg",
+  "level": "easy",
+  "statement": "∀ x : ℝ, 0 ≤ (x - 5) ^ 2 + 18",
+  "reference": "intro x\n  positivity"
+ },
+ {
+  "id": "p232",
+  "family": "solve",
+  "level": "easy",
+  "statement": "∀ x : ℕ, x + 24 = 50 → x = 26",
+  "reference": "intro x h\n  omega"
+ },
+ {
+  "id": "p233",
+  "family": "square",
+  "level": "easy",
+  "statement": "∀ x : ℤ, (x + 18) ^ 2 = x ^ 2 + 36 * x + 324",
+  "reference": "intro x\n  ring"
+ },
+ {
+  "id": "p234",
+  "family": "add",
+  "level": "easy",
+  "statement": "(18 : ℕ) + 39 = 57",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p235",
+  "family": "dvd",
+  "level": "easy",
+  "statement": "∀ n : ℕ, 32 ∣ 32 * n",
+  "reference": "intro n\n  exact dvd_mul_right _ _"
+ },
+ {
+  "id": "p236",
+  "family": "even",
+  "level": "medium",
+  "statement": "∀ n : ℕ, Even (2 * n + 94)",
+  "reference": "intro n\n  exact ⟨n + 47, by ring⟩"
+ },
+ {
+  "id": "p237",
+  "family": "ineq",
+  "level": "medium",
+  "statement": "∀ a b : ℝ, 1 * a * b ≤ 4 * (a ^ 2 + b ^ 2)",
+  "reference": "intro a b\n  nlinarith [sq_nonneg (a - b), sq_nonneg a, sq_nonneg b]"
+ },
+ {
+  "id": "p238",
+  "family": "mod",
+  "level": "easy",
+  "statement": "(111 : ℕ) % 10 = 1",
+  "reference": "norm_num"
+ },
+ {
+  "id": "p239",
+  "family": "mul",
+  "level": "easy",
+  "statement": "(25 : ℕ) * 4 = 100",
+  "reference": "norm_num"
+ }
+]
