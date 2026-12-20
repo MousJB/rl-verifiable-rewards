@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import queue
 import re
+import textwrap
 from concurrent.futures import ThreadPoolExecutor
 
 from .problems import HEADER
@@ -22,7 +23,7 @@ FORBIDDEN = re.compile(
 
 def indent_tactics(tactics: str) -> str:
     """Indent every line so the whole block stays inside the `by`. No line can start a new top-level command."""
-    lines = tactics.strip("\n").splitlines()
+    lines = textwrap.dedent(tactics).strip("\n").splitlines()
     return "\n".join("  " + l if l.strip() else l for l in lines)
 
 
