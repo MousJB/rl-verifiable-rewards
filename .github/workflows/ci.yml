@@ -9,9 +9,29 @@ permissions:
   contents: read
 
 jobs:
-  lean-problems:
-    # Every generated problem has a reference proof that Lean accepts.
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[dev]"
+      - run: python -m pytest -q
+
+  lean:
+    # Builds the reference proofs, then runs the reward checker against a real Lean REPL.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: leanprover/lean-action@v1
+      - name: Build the REPL with our Lean version
+        run: |
+          git clone --depth 1 https://github.com/leanprover-community/repl "$RUNNER_TEMP/repl"
+          cp lean-toolchain "$RUNNER_TEMP/repl/lean-toolchain"
+          cd "$RUNNER_TEMP/repl" && lake build
+      - name: Reward checker against real Lean
+        run: |
+          pip install pytest
+          REPL_EXE="$RUNNER_TEMP/repl/.lake/build/bin/repl" LEAN_PROJECT="$PWD" PYTHONPATH=. python -m pytest -q tests/test_checker_integration.py
